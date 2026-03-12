@@ -518,6 +518,27 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── VIDEO DEMO ── */}
+      <section className="py-24 border-t border-zinc-800/50 bg-zinc-900/20">
+        <div className="max-w-4xl mx-auto px-6">
+          <div className="font-mono text-green-400 text-sm mb-3">// DEMO</div>
+          <h2 className="font-mono text-3xl font-black text-white mb-4">SEE IT IN ACTION</h2>
+          <p className="font-sans text-zinc-400 mb-10 max-w-xl">
+            Watch how dropping a single .cursorrules file transforms the AI's output — from generic boilerplate to production-ready code that matches your exact stack.
+          </p>
+          <div className="relative w-full aspect-video bg-zinc-900 border border-zinc-700 rounded-lg overflow-hidden flex items-center justify-center">
+            <div className="text-center">
+              <div className="w-16 h-16 rounded-full border-2 border-green-400/50 flex items-center justify-center mx-auto mb-4">
+                <svg className="w-6 h-6 text-green-400 ml-1" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </div>
+              <p className="font-mono text-zinc-500 text-sm">// demo video coming soon</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ── FAQ ── */}
       <section className="py-24 border-t border-zinc-800/50 bg-zinc-900/20">
         <div className="max-w-3xl mx-auto px-6">
@@ -578,6 +599,31 @@ export default function Home() {
           <p className="font-sans text-zinc-500 text-sm mt-4">
             One-time payment · Instant download · 7-day money-back guarantee
           </p>
+        </div>
+      </section>
+
+      {/* ── AFFILIATE ── */}
+      <section className="py-16 border-t border-zinc-800/50">
+        <div className="max-w-4xl mx-auto px-6">
+          <div className="border border-zinc-700/50 rounded-xl p-8 bg-zinc-900/30 flex flex-col md:flex-row items-center gap-8">
+            <div className="flex-1">
+              <div className="font-mono text-amber-400 text-xs mb-2">// AFFILIATE_PROGRAM</div>
+              <h3 className="font-mono text-xl font-black text-white mb-2">Earn 30% per sale</h3>
+              <p className="font-sans text-zinc-400 text-sm leading-relaxed">
+                Share the toolkit with your audience and earn 30% commission on every sale — automatically tracked and paid out via Lemon Squeezy. No minimum payout. No expiry.
+              </p>
+            </div>
+            <div className="shrink-0">
+              <a
+                href="https://vibecoder.lemonsqueezy.com/affiliates"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block font-mono font-bold border border-amber-400/60 text-amber-400 px-6 py-3 rounded text-sm hover:bg-amber-400/10 transition-colors"
+              >
+                JOIN AFFILIATE PROGRAM →
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
