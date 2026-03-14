@@ -16,12 +16,12 @@ const CURSOR_RULES_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/3105196633565982
 const CHEATSHEETS_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663356598254/ZkLQ2ykaqtWB87EWqHYK5g/product-cheatsheets-kHBrDMox3nP4UrFWmpx5uT.webp";
 const CHECKLIST_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663356598254/ZkLQ2ykaqtWB87EWqHYK5g/product-checklist-bPtLc5WVYZdamgMv4sJqvo.webp";
 
-// Lemon Squeezy checkout URLs — replace with your actual product URLs
+// Stripe checkout URLs — live payment links
 const CHECKOUT_URLS = {
-  cursorRules: "https://vibecoder.lemonsqueezy.com/buy/cursor-rules-pack",
-  cheatSheets: "https://vibecoder.lemonsqueezy.com/buy/ai-dev-cheat-sheets",
-  checklist: "https://vibecoder.lemonsqueezy.com/buy/saas-launch-checklist",
-  bundle: "https://vibecoder.lemonsqueezy.com/buy/vibe-coders-toolkit-bundle",
+  cursorRules: "https://buy.stripe.com/bJe5kC3Do2xC1i13RS0Fi0b",
+  cheatSheets: "https://buy.stripe.com/4gM7sKei21tybWF7440Fi0e",
+  checklist: "https://buy.stripe.com/5kQ9ASgqa5JO9Oxdss0Fi0f",
+  bundle: "https://buy.stripe.com/eVq14m0rc4FK3q9fAA0Fi0a",
 };
 
 const terminalLines = [
